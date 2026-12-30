@@ -1,5 +1,16 @@
 # LGPrivacyShield
 
+<p align="center">
+  <a href="https://github.com/snapetech-org/LGPrivacyShield/releases/latest"><img src="https://img.shields.io/github/v/release/snapetech-org/LGPrivacyShield?sort=date&amp;label=version&amp;color=007ec6" alt="Latest release"></a>
+  <a href="https://github.com/snapetech-org/LGPrivacyShield/releases"><img src="https://img.shields.io/github/downloads/snapetech-org/LGPrivacyShield/total?color=007ec6" alt="Release downloads"></a>
+  <a href="https://github.com/snapetech-org/LGPrivacyShield/releases/latest"><img src="https://img.shields.io/badge/webOS-IPK-a50034?logo=lg&amp;logoColor=white" alt="webOS IPK"></a>
+  <a href="https://github.com/snapetech-org/LGPrivacyShield/releases/latest"><img src="https://img.shields.io/badge/Homebrew-manifest-32699b?logo=lg&amp;logoColor=white" alt="Homebrew manifest"></a>
+  <br>
+  <a href="#install-and-help"><img src="https://img.shields.io/badge/install-guide-3767a2" alt="install guide"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-de5a32" alt="license AGPL-3.0"></a>
+  <a href="https://github.com/snapetech-org/LGPrivacyShield/issues"><img src="https://img.shields.io/badge/support-issues-5865F2?logo=github&amp;logoColor=white" alt="support issues"></a>
+</p>
+
 ### Make your LG TV’s privacy controls easier to see and manage.
 
 See Live Plus and voice status, adjust the controls your TV supports, and save settings to restore later.
